@@ -1,0 +1,62 @@
+{
+  "schema_version": 1,
+  "dataset": "sjonabok-data-quentel1544",
+  "source_url": "https://archive.org/details/quentell-1544-eyn-new-kuenstich-bnfbpt-6k-1510823d",
+  "object": {
+    "title": "Eyn new kunstlich Modelbuech, darynn vill schoener staelen",
+    "publisher": "Peter Quentel",
+    "place": "Cologne",
+    "year": "1544",
+    "holder": "Bibliothèque nationale de France",
+    "accession": "Gallica bpt6k1510823d"
+  },
+  "overview": {
+    "catalogue_note": "mostly freehand line designs and scrollwork; counted: net pages n64 (left half) and n65, alphabets n66 (blackletter) and n67 (Roman capitals)"
+  },
+  "dataset_catalogue": {
+    "code": "quentel1544",
+    "title": "Eyn new kunstlich Modelbuech, darynn vill schoener staelen",
+    "author": "",
+    "publisher": "Peter Quentel",
+    "place": "Cologne",
+    "country": "Germany",
+    "year": "1544",
+    "year_note": "",
+    "kind": "printed pattern book (woodcut)",
+    "holder": "Bibliothèque nationale de France",
+    "holder_place": "Paris",
+    "accession": "Gallica bpt6k1510823d",
+    "record_url": "https://archive.org/details/quentell-1544-eyn-new-kuenstich-bnfbpt-6k-1510823d",
+    "rights": "Public domain work; Gallica scan terms (free non-commercial reuse)",
+    "rights_source": "BnF Gallica conditions of use; only extracted grids are published",
+    "images": "71",
+    "chart_plates": "",
+    "notes": "mostly freehand line designs and scrollwork; counted: net pages n64 (left half) and n65, alphabets n66 (blackletter) and n67 (Roman capitals)",
+    "lat": "50.9375",
+    "lon": "6.9603",
+    "status": "partly digitised (1 chart)",
+    "first_edition": "1544",
+    "copied_from": "quentel1532",
+    "copied_note": ""
+  },
+  "linked_records": [
+    {
+      "url": "https://archive.org/details/quentell-1544-eyn-new-kuenstich-bnfbpt-6k-1510823d",
+      "role": "Source record for this copy"
+    },
+    {
+      "url": "https://archive.org/metadata/quentell-1544-eyn-new-kuenstich-bnfbpt-6k-1510823d",
+      "role": "Archive item metadata"
+    }
+  ],
+  "provenance": [],
+  "exhibition_history": [],
+  "catalogue_raisonne": [],
+  "references": [],
+  "section_status": {
+    "provenance": "not_available_in_consulted_records",
+    "exhibition_history": "not_available_in_consulted_records",
+    "catalogue_raisonne": "not_available_in_consulted_records",
+    "references": "not_available_in_consulted_records"
+  }
+}
