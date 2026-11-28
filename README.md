@@ -1,13 +1,15 @@
 # Eyn new kunstlich Modelbuech, darynn vill schoener staelen (1544)
 
-This draft contains 1 existing Sjónabók grids. The chart ledger contains 14 entries still marked `redo`.
+The [draft TXT gallery](https://hideftextiles.github.io/sjonabok-data-quentel1544-lotz17/) contains 18 grids from Archive scan pages n62–n67. The gallery counts scan pages from one, so these appear as plates 63–68.
 
-- [Browse and download TXT grids](https://hideftextiles.github.io/sjonabok-data-quentel1544-lotz17/)
-- [Source catalogue and rights](metadata/README.md)
-- [Source record](https://archive.org/details/quentell-1544-eyn-new-kuenstich-bnfbpt-6k-1510823d)
+| Archive page | Gallery plate | Content |
+|---|---:|---|
+| n62–n63 | 63–64 | Freehand woodcut outlines |
+| n64 | 65 | Counted net on the left and a freehand ornament on the right |
+| n65 | 66 | Existing reviewed net grid |
+| n66 | 67 | Blackletter alphabet |
+| n67 | 68 | Roman-capital alphabet |
 
-The [source page ledger](books/images.csv) records how to find each scanned page. The [chart ledger](books/charts.csv) records the reader's region, dimensions and review result. Existing grids and reading records were copied from [Sjónabók b4368ee4e7b0](https://github.com/HiDefTextiles/Sjonabok/tree/b4368ee4e7b0c33dd8102c4bd26c2a6f9b82f720).
+The [first-pass report](metadata/pages-63-68-first-pass.json) records each source URL, crop and chart reading. We used the Archive page-download endpoint to read the BnF scan and discarded the working images after processing. Sjónabók's drawing reader sampled freehand outlines onto a chosen grid. Its woodcut reader produced the draft counted and alphabet grids, which still need cell and segmentation review. Earlier `redo` entries remain in the [chart ledger](books/charts.csv) for comparison.
 
-mostly freehand line designs and scrollwork; counted: net pages n64 (left half) and n65, alphabets n66 (blackletter) and n67 (Roman capitals)
-
-The historical designs are public domain. This repository includes the extracted grids and links to the scans. See the [catalogue record](metadata/catalogue.json) for scan terms.
+[Source pages](books/images.csv) · [Catalogue and scan rights](metadata/README.md) · [Toolkit revision](https://github.com/HiDefTextiles/Sjonabok/tree/b4368ee4e7b0c33dd8102c4bd26c2a6f9b82f720)

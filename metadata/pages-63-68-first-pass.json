@@ -1,0 +1,441 @@
+{
+  "toolkit_revision": "b4368ee4e7b0c33dd8102c4bd26c2a6f9b82f720",
+  "source_copy": "Gallica bpt6k1510823d (Lotz 17)",
+  "numbering": "The gallery plate is the zero-based Archive n index plus one.",
+  "reader_options": {
+    "drawing": {
+      "fill": false,
+      "cells": 120,
+      "cover": 0.25
+    },
+    "woodcut": "default"
+  },
+  "original_grid": {
+    "grid": "patterns/books/quentel1544_66.txt",
+    "archive_page": "n65",
+    "plate": 66,
+    "status": "existing reviewed reading"
+  },
+  "pages": [
+    {
+      "name": "plate63-outline",
+      "archive_page": "n62",
+      "source_dimensions": [
+        4267,
+        5642
+      ],
+      "crop_pixels": [
+        512,
+        378,
+        3584,
+        4796
+      ],
+      "layout": "drawing",
+      "candidates": [
+        {
+          "name": "plate63-outline_d1",
+          "box": [
+            364,
+            47,
+            3063,
+            4413
+          ],
+          "angle": 0.0,
+          "rows": 195,
+          "cols": 120,
+          "pitch_x": 22.49,
+          "pitch_y": 22.49,
+          "threshold": 0.306,
+          "uncertain": 1184,
+          "fill": 0.118,
+          "grid": "patterns/books/quentel1544_63_outline_p1.txt"
+        }
+      ],
+      "source_url": "https://archive.org/details/quentell-1544-eyn-new-kuenstich-bnfbpt-6k-1510823d/page/n62/mode/1up",
+      "plate": 63
+    },
+    {
+      "name": "plate64-outline",
+      "archive_page": "n63",
+      "source_dimensions": [
+        4267,
+        5609
+      ],
+      "crop_pixels": [
+        683,
+        325,
+        3627,
+        4712
+      ],
+      "layout": "drawing",
+      "candidates": [
+        {
+          "name": "plate64-outline_d1",
+          "box": [
+            108,
+            145,
+            2917,
+            4250
+          ],
+          "angle": 0.0,
+          "rows": 176,
+          "cols": 120,
+          "pitch_x": 23.41,
+          "pitch_y": 23.41,
+          "threshold": 0.227,
+          "uncertain": 661,
+          "fill": 0.044,
+          "grid": "patterns/books/quentel1544_64_outline_p1.txt"
+        }
+      ],
+      "source_url": "https://archive.org/details/quentell-1544-eyn-new-kuenstich-bnfbpt-6k-1510823d/page/n63/mode/1up",
+      "plate": 64
+    },
+    {
+      "name": "plate65-net",
+      "archive_page": "n64",
+      "source_dimensions": [
+        4267,
+        5642
+      ],
+      "crop_pixels": [
+        542,
+        288,
+        2279,
+        4796
+      ],
+      "layout": "woodcut",
+      "candidates": [
+        {
+          "name": "plate65-net_b1",
+          "box": [
+            0,
+            49,
+            1737,
+            4458
+          ],
+          "angle": 1.149999999999987,
+          "rows": 104,
+          "cols": 40,
+          "pitch_x": 42.86,
+          "pitch_y": 42.86,
+          "threshold": 0.471,
+          "uncertain": 649,
+          "fill": 0.51,
+          "grid": "patterns/books/quentel1544_65_net_p1.txt"
+        }
+      ],
+      "source_url": "https://archive.org/details/quentell-1544-eyn-new-kuenstich-bnfbpt-6k-1510823d/page/n64/mode/1up",
+      "plate": 65
+    },
+    {
+      "name": "plate65-outline",
+      "archive_page": "n64",
+      "source_dimensions": [
+        4267,
+        5642
+      ],
+      "crop_pixels": [
+        2198,
+        299,
+        3486,
+        4767
+      ],
+      "layout": "drawing",
+      "candidates": [
+        {
+          "name": "plate65-outline_d1",
+          "box": [
+            0,
+            55,
+            1288,
+            4451
+          ],
+          "angle": 0.0,
+          "rows": 410,
+          "cols": 121,
+          "pitch_x": 10.73,
+          "pitch_y": 10.73,
+          "threshold": 0.282,
+          "uncertain": 2530,
+          "fill": 0.156,
+          "grid": "patterns/books/quentel1544_65_outline_p1.txt"
+        }
+      ],
+      "source_url": "https://archive.org/details/quentell-1544-eyn-new-kuenstich-bnfbpt-6k-1510823d/page/n64/mode/1up",
+      "plate": 65
+    },
+    {
+      "name": "plate67-alphabet",
+      "archive_page": "n66",
+      "source_dimensions": [
+        4267,
+        5642
+      ],
+      "crop_pixels": [
+        832,
+        372,
+        3123,
+        4880
+      ],
+      "layout": "woodcut",
+      "candidates": [
+        {
+          "name": "plate67-alphabet_b1",
+          "box": [
+            113,
+            94,
+            2291,
+            4382
+          ],
+          "angle": -8.881784197001252e-15,
+          "rows": 31,
+          "cols": 93,
+          "pitch_x": 23.18,
+          "pitch_y": 23.18,
+          "threshold": 0.388,
+          "uncertain": 627,
+          "fill": 0.605,
+          "grid": "patterns/books/quentel1544_67_alphabet_p1.txt"
+        },
+        {
+          "name": "plate67-alphabet_b2",
+          "box": [
+            113,
+            94,
+            2291,
+            4382
+          ],
+          "angle": -8.881784197001252e-15,
+          "rows": 68,
+          "cols": 94,
+          "pitch_x": 23.18,
+          "pitch_y": 23.18,
+          "threshold": 0.388,
+          "uncertain": 1177,
+          "fill": 0.617,
+          "grid": "patterns/books/quentel1544_67_alphabet_p2.txt"
+        },
+        {
+          "name": "plate67-alphabet_b3",
+          "box": [
+            113,
+            94,
+            2291,
+            4382
+          ],
+          "angle": -8.881784197001252e-15,
+          "rows": 9,
+          "cols": 94,
+          "pitch_x": 23.18,
+          "pitch_y": 23.18,
+          "threshold": 0.388,
+          "uncertain": 194,
+          "fill": 0.534,
+          "grid": "patterns/books/quentel1544_67_alphabet_p3.txt"
+        },
+        {
+          "name": "plate67-alphabet_b4",
+          "box": [
+            113,
+            94,
+            2291,
+            4382
+          ],
+          "angle": -8.881784197001252e-15,
+          "rows": 18,
+          "cols": 93,
+          "pitch_x": 23.18,
+          "pitch_y": 23.18,
+          "threshold": 0.388,
+          "uncertain": 352,
+          "fill": 0.628,
+          "grid": "patterns/books/quentel1544_67_alphabet_p4.txt"
+        },
+        {
+          "name": "plate67-alphabet_b5",
+          "box": [
+            113,
+            94,
+            2291,
+            4382
+          ],
+          "angle": -8.881784197001252e-15,
+          "rows": 4,
+          "cols": 93,
+          "pitch_x": 23.18,
+          "pitch_y": 23.18,
+          "threshold": 0.388,
+          "uncertain": 133,
+          "fill": 0.414,
+          "grid": "patterns/books/quentel1544_67_alphabet_p5.txt"
+        },
+        {
+          "name": "plate67-alphabet_b6",
+          "box": [
+            113,
+            94,
+            2291,
+            4382
+          ],
+          "angle": -8.881784197001252e-15,
+          "rows": 10,
+          "cols": 93,
+          "pitch_x": 23.18,
+          "pitch_y": 23.18,
+          "threshold": 0.388,
+          "uncertain": 229,
+          "fill": 0.651,
+          "grid": "patterns/books/quentel1544_67_alphabet_p6.txt"
+        },
+        {
+          "name": "plate67-alphabet_b7",
+          "box": [
+            113,
+            94,
+            2291,
+            4382
+          ],
+          "angle": -8.881784197001252e-15,
+          "rows": 21,
+          "cols": 93,
+          "pitch_x": 23.18,
+          "pitch_y": 23.18,
+          "threshold": 0.388,
+          "uncertain": 352,
+          "fill": 0.659,
+          "grid": "patterns/books/quentel1544_67_alphabet_p7.txt"
+        }
+      ],
+      "source_url": "https://archive.org/details/quentell-1544-eyn-new-kuenstich-bnfbpt-6k-1510823d/page/n66/mode/1up",
+      "plate": 67
+    },
+    {
+      "name": "plate68-alphabet",
+      "archive_page": "n67",
+      "source_dimensions": [
+        4267,
+        5596
+      ],
+      "crop_pixels": [
+        832,
+        353,
+        3559,
+        4701
+      ],
+      "layout": "woodcut",
+      "candidates": [
+        {
+          "name": "plate68-alphabet_b1",
+          "box": [
+            0,
+            97,
+            2714,
+            4348
+          ],
+          "angle": -1.400000000000004,
+          "rows": 19,
+          "cols": 78,
+          "pitch_x": 34.47,
+          "pitch_y": 34.47,
+          "threshold": 0.475,
+          "uncertain": 291,
+          "fill": 0.379,
+          "grid": "patterns/books/quentel1544_68_alphabet_p1.txt"
+        },
+        {
+          "name": "plate68-alphabet_b2",
+          "box": [
+            0,
+            97,
+            2714,
+            4348
+          ],
+          "angle": -1.400000000000004,
+          "rows": 19,
+          "cols": 79,
+          "pitch_x": 34.47,
+          "pitch_y": 34.47,
+          "threshold": 0.475,
+          "uncertain": 215,
+          "fill": 0.339,
+          "grid": "patterns/books/quentel1544_68_alphabet_p2.txt"
+        },
+        {
+          "name": "plate68-alphabet_b3",
+          "box": [
+            0,
+            97,
+            2714,
+            4348
+          ],
+          "angle": -1.400000000000004,
+          "rows": 22,
+          "cols": 79,
+          "pitch_x": 34.47,
+          "pitch_y": 34.47,
+          "threshold": 0.475,
+          "uncertain": 284,
+          "fill": 0.353,
+          "grid": "patterns/books/quentel1544_68_alphabet_p3.txt"
+        },
+        {
+          "name": "plate68-alphabet_b4",
+          "box": [
+            0,
+            97,
+            2714,
+            4348
+          ],
+          "angle": -1.400000000000004,
+          "rows": 19,
+          "cols": 79,
+          "pitch_x": 34.47,
+          "pitch_y": 34.47,
+          "threshold": 0.475,
+          "uncertain": 305,
+          "fill": 0.422,
+          "grid": "patterns/books/quentel1544_68_alphabet_p4.txt"
+        },
+        {
+          "name": "plate68-alphabet_b5",
+          "box": [
+            0,
+            97,
+            2714,
+            4348
+          ],
+          "angle": -1.400000000000004,
+          "rows": 21,
+          "cols": 79,
+          "pitch_x": 34.47,
+          "pitch_y": 34.47,
+          "threshold": 0.475,
+          "uncertain": 298,
+          "fill": 0.36,
+          "grid": "patterns/books/quentel1544_68_alphabet_p5.txt"
+        },
+        {
+          "name": "plate68-alphabet_b6",
+          "box": [
+            0,
+            97,
+            2714,
+            4348
+          ],
+          "angle": -1.400000000000004,
+          "rows": 23,
+          "cols": 79,
+          "pitch_x": 34.47,
+          "pitch_y": 34.47,
+          "threshold": 0.475,
+          "uncertain": 427,
+          "fill": 0.496,
+          "grid": "patterns/books/quentel1544_68_alphabet_p6.txt"
+        }
+      ],
+      "source_url": "https://archive.org/details/quentell-1544-eyn-new-kuenstich-bnfbpt-6k-1510823d/page/n67/mode/1up",
+      "plate": 68
+    }
+  ]
+}

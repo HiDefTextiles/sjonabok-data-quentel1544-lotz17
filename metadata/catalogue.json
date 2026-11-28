@@ -11,7 +11,7 @@
     "accession": "Gallica bpt6k1510823d"
   },
   "overview": {
-    "catalogue_note": "mostly freehand line designs and scrollwork; counted: net pages n64 (left half) and n65, alphabets n66 (blackletter) and n67 (Roman capitals)"
+    "catalogue_note": "Freehand woodcuts n62 and n63, counted net with freehand ornament n64, counted net n65, blackletter n66 and Roman capitals n67."
   },
   "dataset_catalogue": {
     "code": "quentel1544",
@@ -30,11 +30,11 @@
     "rights": "Public domain work; Gallica scan terms (free non-commercial reuse)",
     "rights_source": "BnF Gallica conditions of use; only extracted grids are published",
     "images": "71",
-    "chart_plates": "",
-    "notes": "mostly freehand line designs and scrollwork; counted: net pages n64 (left half) and n65, alphabets n66 (blackletter) and n67 (Roman capitals)",
+    "chart_plates": "63–68 (Archive n62–n67)",
+    "notes": "Freehand woodcuts n62 and n63, counted net with freehand ornament n64, counted net n65, blackletter n66 and Roman capitals n67.",
     "lat": "50.9375",
     "lon": "6.9603",
-    "status": "partly digitised (1 chart)",
+    "status": "First pass · 18 grids on six scan pages",
     "first_edition": "1544",
     "copied_from": "quentel1532",
     "copied_note": ""
