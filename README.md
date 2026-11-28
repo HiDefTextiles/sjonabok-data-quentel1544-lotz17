@@ -2,7 +2,7 @@
 
 This draft contains 1 existing Sjónabók grids. The chart ledger contains 14 entries still marked `redo`.
 
-- [Browse and download TXT grids](https://hideftextiles.github.io/sjonabok-data-quentel1544/)
+- [Browse and download TXT grids](https://hideftextiles.github.io/sjonabok-data-quentel1544-lotz17/)
 - [Source catalogue and rights](metadata/README.md)
 - [Source record](https://archive.org/details/quentell-1544-eyn-new-kuenstich-bnfbpt-6k-1510823d)
 
