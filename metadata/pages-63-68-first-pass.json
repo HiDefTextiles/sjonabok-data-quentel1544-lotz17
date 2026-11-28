@@ -1,7 +1,7 @@
 {
   "toolkit_revision": "b4368ee4e7b0c33dd8102c4bd26c2a6f9b82f720",
   "source_copy": "Gallica bpt6k1510823d (Lotz 17)",
-  "numbering": "The gallery plate is the zero-based Archive n index plus one.",
+  "numbering": "Gallery and ledger page labels follow the Archive n index. Existing TXT filenames retain the earlier one-based numbering.",
   "reader_options": {
     "drawing": {
       "fill": false,
@@ -13,7 +13,7 @@
   "original_grid": {
     "grid": "patterns/books/quentel1544_66.txt",
     "archive_page": "n65",
-    "plate": 66,
+    "plate": 65,
     "status": "existing reviewed reading"
   },
   "pages": [
@@ -52,7 +52,7 @@
         }
       ],
       "source_url": "https://archive.org/details/quentell-1544-eyn-new-kuenstich-bnfbpt-6k-1510823d/page/n62/mode/1up",
-      "plate": 63
+      "plate": 62
     },
     {
       "name": "plate64-outline",
@@ -89,7 +89,7 @@
         }
       ],
       "source_url": "https://archive.org/details/quentell-1544-eyn-new-kuenstich-bnfbpt-6k-1510823d/page/n63/mode/1up",
-      "plate": 64
+      "plate": 63
     },
     {
       "name": "plate65-net",
@@ -126,7 +126,7 @@
         }
       ],
       "source_url": "https://archive.org/details/quentell-1544-eyn-new-kuenstich-bnfbpt-6k-1510823d/page/n64/mode/1up",
-      "plate": 65
+      "plate": 64
     },
     {
       "name": "plate65-outline",
@@ -163,7 +163,7 @@
         }
       ],
       "source_url": "https://archive.org/details/quentell-1544-eyn-new-kuenstich-bnfbpt-6k-1510823d/page/n64/mode/1up",
-      "plate": 65
+      "plate": 64
     },
     {
       "name": "plate67-alphabet",
@@ -308,7 +308,7 @@
         }
       ],
       "source_url": "https://archive.org/details/quentell-1544-eyn-new-kuenstich-bnfbpt-6k-1510823d/page/n66/mode/1up",
-      "plate": 67
+      "plate": 66
     },
     {
       "name": "plate68-alphabet",
@@ -435,7 +435,7 @@
         }
       ],
       "source_url": "https://archive.org/details/quentell-1544-eyn-new-kuenstich-bnfbpt-6k-1510823d/page/n67/mode/1up",
-      "plate": 68
+      "plate": 67
     }
   ]
 }

@@ -1,33 +1,33 @@
 name,book,plate,band,image,region,box,angle,pitch,rows,cols,uncertain,status
-quentel1544_65,quentel1544,65,1,n64,b1,323 198 2083 2848,0.0,25.91/24.69,107,67,0.084,redo
-quentel1544_66,quentel1544,66,1,n65,b1,500 297 2202 3032,0.0,30.06/30.91,87,56,0.038,good
-quentel1544_67_p1,quentel1544,67,1,n66,b1,563 280 1890 2852,-8.881784197001252e-15,13.91/13.91,31,95,0.214,redo
-quentel1544_67_p2,quentel1544,67,2,n66,b2,563 280 1890 2852,-8.881784197001252e-15,13.91/13.91,68,93,0.183,redo
-quentel1544_67_p3,quentel1544,67,3,n66,b3,563 280 1890 2852,-8.881784197001252e-15,13.91/13.91,7,94,0.204,redo
-quentel1544_67_p4,quentel1544,67,4,n66,b4,563 280 1890 2852,-8.881784197001252e-15,13.91/13.91,7,93,0.137,redo
-quentel1544_67_p5,quentel1544,67,5,n66,b5,563 280 1890 2852,-8.881784197001252e-15,13.91/13.91,9,95,0.22,redo
-quentel1544_67_p6,quentel1544,67,6,n66,b6,563 280 1890 2852,-8.881784197001252e-15,13.91/13.91,33,95,0.2,redo
-quentel1544_68_p1,quentel1544,68,1,n67,b1,352 202 1595 2239,-1.400000000000004,15.5/15.5,19,80,0.162,redo
-quentel1544_68_p2,quentel1544,68,2,n67,b2,352 202 1595 2239,-1.400000000000004,15.5/15.5,19,79,0.137,redo
-quentel1544_68_p3,quentel1544,68,3,n67,b3,352 202 1595 2239,-1.400000000000004,15.5/15.5,22,79,0.159,redo
-quentel1544_68_p4,quentel1544,68,4,n67,b4,352 202 1595 2239,-1.400000000000004,15.5/15.5,19,78,0.2,redo
-quentel1544_68_p5,quentel1544,68,5,n67,b5,352 202 1595 2239,-1.400000000000004,15.5/15.5,21,80,0.182,redo
-quentel1544_68_p6,quentel1544,68,6,n67,b6,352 202 1595 2239,-1.400000000000004,15.5/15.5,21,80,0.232,redo
-quentel1544_68_p7,quentel1544,68,7,n67,b7,352 202 1595 2239,-1.400000000000004,15.5/15.5,8,80,0.047,redo
-quentel1544_63_outline_p1,quentel1544,63,1,n62,drawing:outline,364 47 3063 4413,0.0,22.49/22.49,195,120,0.051,draft outline approximation
-quentel1544_64_outline_p1,quentel1544,64,1,n63,drawing:outline,108 145 2917 4250,0.0,23.41/23.41,176,120,0.031,draft outline approximation
-quentel1544_65_net_p1,quentel1544,65,1,n64,woodcut:net,0 49 1737 4458,1.149999999999987,42.86/42.86,104,40,0.156,draft counted grid
-quentel1544_65_outline_p1,quentel1544,65,1,n64,drawing:outline,0 55 1288 4451,0.0,10.73/10.73,410,121,0.051,draft outline approximation
-quentel1544_67_alphabet_p1,quentel1544,67,1,n66,woodcut:alphabet,113 94 2291 4382,-8.881784197001252e-15,23.18/23.18,31,93,0.217,draft counted alphabet grid
-quentel1544_67_alphabet_p2,quentel1544,67,2,n66,woodcut:alphabet,113 94 2291 4382,-8.881784197001252e-15,23.18/23.18,68,94,0.184,draft counted alphabet grid
-quentel1544_67_alphabet_p3,quentel1544,67,3,n66,woodcut:alphabet,113 94 2291 4382,-8.881784197001252e-15,23.18/23.18,9,94,0.229,draft counted alphabet grid
-quentel1544_67_alphabet_p4,quentel1544,67,4,n66,woodcut:alphabet,113 94 2291 4382,-8.881784197001252e-15,23.18/23.18,18,93,0.21,draft counted alphabet grid
-quentel1544_67_alphabet_p5,quentel1544,67,5,n66,woodcut:alphabet,113 94 2291 4382,-8.881784197001252e-15,23.18/23.18,4,93,0.358,draft counted alphabet grid
-quentel1544_67_alphabet_p6,quentel1544,67,6,n66,woodcut:alphabet,113 94 2291 4382,-8.881784197001252e-15,23.18/23.18,10,93,0.246,draft counted alphabet grid
-quentel1544_67_alphabet_p7,quentel1544,67,7,n66,woodcut:alphabet,113 94 2291 4382,-8.881784197001252e-15,23.18/23.18,21,93,0.18,draft counted alphabet grid
-quentel1544_68_alphabet_p1,quentel1544,68,1,n67,woodcut:alphabet,0 97 2714 4348,-1.400000000000004,34.47/34.47,19,78,0.196,draft counted alphabet grid
-quentel1544_68_alphabet_p2,quentel1544,68,2,n67,woodcut:alphabet,0 97 2714 4348,-1.400000000000004,34.47/34.47,19,79,0.143,draft counted alphabet grid
-quentel1544_68_alphabet_p3,quentel1544,68,3,n67,woodcut:alphabet,0 97 2714 4348,-1.400000000000004,34.47/34.47,22,79,0.163,draft counted alphabet grid
-quentel1544_68_alphabet_p4,quentel1544,68,4,n67,woodcut:alphabet,0 97 2714 4348,-1.400000000000004,34.47/34.47,19,79,0.203,draft counted alphabet grid
-quentel1544_68_alphabet_p5,quentel1544,68,5,n67,woodcut:alphabet,0 97 2714 4348,-1.400000000000004,34.47/34.47,21,79,0.18,draft counted alphabet grid
-quentel1544_68_alphabet_p6,quentel1544,68,6,n67,woodcut:alphabet,0 97 2714 4348,-1.400000000000004,34.47/34.47,23,79,0.235,draft counted alphabet grid
+quentel1544_65,quentel1544,64,1,n64,b1,323 198 2083 2848,0.0,25.91/24.69,107,67,0.084,redo
+quentel1544_66,quentel1544,65,1,n65,b1,500 297 2202 3032,0.0,30.06/30.91,87,56,0.038,reviewed counted motif
+quentel1544_67_p1,quentel1544,66,1,n66,b1,563 280 1890 2852,-8.881784197001252e-15,13.91/13.91,31,95,0.214,redo
+quentel1544_67_p2,quentel1544,66,2,n66,b2,563 280 1890 2852,-8.881784197001252e-15,13.91/13.91,68,93,0.183,redo
+quentel1544_67_p3,quentel1544,66,3,n66,b3,563 280 1890 2852,-8.881784197001252e-15,13.91/13.91,7,94,0.204,redo
+quentel1544_67_p4,quentel1544,66,4,n66,b4,563 280 1890 2852,-8.881784197001252e-15,13.91/13.91,7,93,0.137,redo
+quentel1544_67_p5,quentel1544,66,5,n66,b5,563 280 1890 2852,-8.881784197001252e-15,13.91/13.91,9,95,0.22,redo
+quentel1544_67_p6,quentel1544,66,6,n66,b6,563 280 1890 2852,-8.881784197001252e-15,13.91/13.91,33,95,0.2,redo
+quentel1544_68_p1,quentel1544,67,1,n67,b1,352 202 1595 2239,-1.400000000000004,15.5/15.5,19,80,0.162,redo
+quentel1544_68_p2,quentel1544,67,2,n67,b2,352 202 1595 2239,-1.400000000000004,15.5/15.5,19,79,0.137,redo
+quentel1544_68_p3,quentel1544,67,3,n67,b3,352 202 1595 2239,-1.400000000000004,15.5/15.5,22,79,0.159,redo
+quentel1544_68_p4,quentel1544,67,4,n67,b4,352 202 1595 2239,-1.400000000000004,15.5/15.5,19,78,0.2,redo
+quentel1544_68_p5,quentel1544,67,5,n67,b5,352 202 1595 2239,-1.400000000000004,15.5/15.5,21,80,0.182,redo
+quentel1544_68_p6,quentel1544,67,6,n67,b6,352 202 1595 2239,-1.400000000000004,15.5/15.5,21,80,0.232,redo
+quentel1544_68_p7,quentel1544,67,7,n67,b7,352 202 1595 2239,-1.400000000000004,15.5/15.5,8,80,0.047,redo
+quentel1544_63_outline_p1,quentel1544,62,1,n62,drawing:outline,364 47 3063 4413,0.0,22.49/22.49,195,120,0.051,draft freehand outline
+quentel1544_64_outline_p1,quentel1544,63,1,n63,drawing:outline,108 145 2917 4250,0.0,23.41/23.41,176,120,0.031,draft freehand outline
+quentel1544_65_net_p1,quentel1544,64,1,n64,woodcut:net,0 49 1737 4458,1.149999999999987,42.86/42.86,104,40,0.156,draft counted grid from left half
+quentel1544_65_outline_p1,quentel1544,64,1,n64,drawing:outline,0 55 1288 4451,0.0,10.73/10.73,410,121,0.051,draft freehand outline from right half
+quentel1544_67_alphabet_p1,quentel1544,66,1,n66,woodcut:alphabet,113 94 2291 4382,-8.881784197001252e-15,23.18/23.18,31,93,0.217,draft counted blackletter alphabet
+quentel1544_67_alphabet_p2,quentel1544,66,2,n66,woodcut:alphabet,113 94 2291 4382,-8.881784197001252e-15,23.18/23.18,68,94,0.184,draft counted blackletter alphabet
+quentel1544_67_alphabet_p3,quentel1544,66,3,n66,woodcut:alphabet,113 94 2291 4382,-8.881784197001252e-15,23.18/23.18,9,94,0.229,draft counted blackletter alphabet
+quentel1544_67_alphabet_p4,quentel1544,66,4,n66,woodcut:alphabet,113 94 2291 4382,-8.881784197001252e-15,23.18/23.18,18,93,0.21,draft counted blackletter alphabet
+quentel1544_67_alphabet_p5,quentel1544,66,5,n66,woodcut:alphabet,113 94 2291 4382,-8.881784197001252e-15,23.18/23.18,4,93,0.358,draft counted blackletter alphabet
+quentel1544_67_alphabet_p6,quentel1544,66,6,n66,woodcut:alphabet,113 94 2291 4382,-8.881784197001252e-15,23.18/23.18,10,93,0.246,draft counted blackletter alphabet
+quentel1544_67_alphabet_p7,quentel1544,66,7,n66,woodcut:alphabet,113 94 2291 4382,-8.881784197001252e-15,23.18/23.18,21,93,0.18,draft counted blackletter alphabet
+quentel1544_68_alphabet_p1,quentel1544,67,1,n67,woodcut:alphabet,0 97 2714 4348,-1.400000000000004,34.47/34.47,19,78,0.196,draft counted Roman-capital alphabet
+quentel1544_68_alphabet_p2,quentel1544,67,2,n67,woodcut:alphabet,0 97 2714 4348,-1.400000000000004,34.47/34.47,19,79,0.143,draft counted Roman-capital alphabet
+quentel1544_68_alphabet_p3,quentel1544,67,3,n67,woodcut:alphabet,0 97 2714 4348,-1.400000000000004,34.47/34.47,22,79,0.163,draft counted Roman-capital alphabet
+quentel1544_68_alphabet_p4,quentel1544,67,4,n67,woodcut:alphabet,0 97 2714 4348,-1.400000000000004,34.47/34.47,19,79,0.203,draft counted Roman-capital alphabet
+quentel1544_68_alphabet_p5,quentel1544,67,5,n67,woodcut:alphabet,0 97 2714 4348,-1.400000000000004,34.47/34.47,21,79,0.18,draft counted Roman-capital alphabet
+quentel1544_68_alphabet_p6,quentel1544,67,6,n67,woodcut:alphabet,0 97 2714 4348,-1.400000000000004,34.47/34.47,23,79,0.235,draft counted Roman-capital alphabet
