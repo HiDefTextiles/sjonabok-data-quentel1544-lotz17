@@ -1,15 +1,17 @@
 # Eyn new kunstlich Modelbuech, darynn vill schoener staelen (1544)
 
-The [draft TXT gallery](https://hideftextiles.github.io/sjonabok-data-quentel1544-lotz17/) contains 18 grids from Archive scan pages n62–n67. The gallery page labels match the Archive scan index. Existing TXT filenames retain the earlier one-based numbering.
+The [counted-grid gallery](https://hideftextiles.github.io/sjonabok-data-quentel1544-lotz17/) has four TXT grids.
 
-| Scan | Gallery page | Content |
-|---|---:|---|
-| n62–n63 | 62–63 | Freehand woodcut outlines |
-| n64 | 64 | Counted net on the left and a freehand ornament on the right |
-| n65 | 65 | Existing reviewed net grid |
-| n66 | 66 | Blackletter alphabet |
-| n67 | 67 | Roman-capital alphabet |
+| Archive page | Coverage |
+|---|---|
+| n62–n63 | Freehand woodcuts recorded in the page ledger |
+| n64 | Counted net on the left |
+| n65 | Counted motif |
+| n66 | Blackletter alphabet sheet |
+| n67 | Roman-capital alphabet sheet |
 
-The [first-pass report](metadata/pages-63-68-first-pass.json) records each source URL, crop and chart reading. We used the Archive page-download endpoint to read the BnF scan and discarded the working images after processing. Sjónabók's drawing reader sampled freehand outlines onto a chosen grid. Its woodcut reader produced the draft counted and alphabet grids, which still need cell and segmentation review. Earlier `redo` entries remain in the [chart ledger](books/charts.csv) for comparison.
+On n64 the right-hand outline is recorded in the page ledger. The existing reviewed n65 grid keeps its original TXT filename.
 
-[Source pages](books/images.csv) · [Catalogue and scan rights](metadata/README.md) · [Toolkit revision](https://github.com/HiDefTextiles/Sjonabok/tree/b4368ee4e7b0c33dd8102c4bd26c2a6f9b82f720)
+[Source pages](books/images.csv) · [First-pass provenance](metadata/pages-63-68-first-pass.json) · [Catalogue and scan rights](metadata/README.md)
+
+Counted alphabets are kept as complete sheets, including their row spacing. [Stafróf](https://github.com/HiDefTextiles/Sjonabok-stafrof) handles individual glyphs. The [sheet readings](metadata/counted-alphabet-sheets.json) record source links, measurements and reader options.

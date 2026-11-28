@@ -1,0 +1,90 @@
+{
+  "reader": "woodcut",
+  "options": {
+    "whole_sheet": true
+  },
+  "sheets": [
+    {
+      "name": "lotz17-n66_sheet",
+      "box": [
+        113,
+        94,
+        2291,
+        4382
+      ],
+      "angle": -8.881784197001252e-15,
+      "rows": 171,
+      "cols": 94,
+      "pitch_x": 23.18,
+      "pitch_y": 23.18,
+      "threshold": 0.388,
+      "uncertain": 3121,
+      "fill": 0.636,
+      "source_url": "https://archive.org/details/quentell-1544-eyn-new-kuenstich-bnfbpt-6k-1510823d/page/n66/mode/1up",
+      "source_dimensions": [
+        4267,
+        5642
+      ],
+      "source_crop": [
+        832,
+        372,
+        3123,
+        4880
+      ],
+      "grid_id": "quentel1544_66_alphabet",
+      "archive_page": "n66",
+      "alphabet": "blackletter",
+      "toolkit_revision": "6b4f3183406563617712e04dfdfea71b070d9821"
+    },
+    {
+      "name": "lotz17-n67_sheet",
+      "box": [
+        0,
+        97,
+        2714,
+        4348
+      ],
+      "angle": -1.400000000000004,
+      "rows": 128,
+      "cols": 79,
+      "pitch_x": 34.47,
+      "pitch_y": 34.47,
+      "threshold": 0.475,
+      "uncertain": 1823,
+      "fill": 0.418,
+      "source_url": "https://archive.org/details/quentell-1544-eyn-new-kuenstich-bnfbpt-6k-1510823d/page/n67/mode/1up",
+      "source_dimensions": [
+        4267,
+        5596
+      ],
+      "source_crop": [
+        832,
+        353,
+        3559,
+        4701
+      ],
+      "grid_id": "quentel1544_67_alphabet",
+      "archive_page": "n67",
+      "alphabet": "Roman-capital",
+      "toolkit_revision": "6b4f3183406563617712e04dfdfea71b070d9821"
+    }
+  ],
+  "superseded_grids": {
+    "quentel1544_63_outline_p1": "freehand outline outside current scope",
+    "quentel1544_64_outline_p1": "freehand outline outside current scope",
+    "quentel1544_65_outline_p1": "freehand outline outside current scope",
+    "quentel1544_67_alphabet_p1": "replaced by whole alphabet sheet",
+    "quentel1544_67_alphabet_p2": "replaced by whole alphabet sheet",
+    "quentel1544_67_alphabet_p3": "replaced by whole alphabet sheet",
+    "quentel1544_67_alphabet_p4": "replaced by whole alphabet sheet",
+    "quentel1544_67_alphabet_p5": "replaced by whole alphabet sheet",
+    "quentel1544_67_alphabet_p6": "replaced by whole alphabet sheet",
+    "quentel1544_67_alphabet_p7": "replaced by whole alphabet sheet",
+    "quentel1544_68_alphabet_p1": "replaced by whole alphabet sheet",
+    "quentel1544_68_alphabet_p2": "replaced by whole alphabet sheet",
+    "quentel1544_68_alphabet_p3": "replaced by whole alphabet sheet",
+    "quentel1544_68_alphabet_p4": "replaced by whole alphabet sheet",
+    "quentel1544_68_alphabet_p5": "replaced by whole alphabet sheet",
+    "quentel1544_68_alphabet_p6": "replaced by whole alphabet sheet"
+  }
+}

@@ -48,7 +48,8 @@
           "threshold": 0.306,
           "uncertain": 1184,
           "fill": 0.118,
-          "grid": "patterns/books/quentel1544_63_outline_p1.txt"
+          "archived_grid": "patterns/books/quentel1544_63_outline_p1.txt",
+          "coverage_note": "freehand outline outside current scope"
         }
       ],
       "source_url": "https://archive.org/details/quentell-1544-eyn-new-kuenstich-bnfbpt-6k-1510823d/page/n62/mode/1up",
@@ -85,7 +86,8 @@
           "threshold": 0.227,
           "uncertain": 661,
           "fill": 0.044,
-          "grid": "patterns/books/quentel1544_64_outline_p1.txt"
+          "archived_grid": "patterns/books/quentel1544_64_outline_p1.txt",
+          "coverage_note": "freehand outline outside current scope"
         }
       ],
       "source_url": "https://archive.org/details/quentell-1544-eyn-new-kuenstich-bnfbpt-6k-1510823d/page/n63/mode/1up",
@@ -159,7 +161,8 @@
           "threshold": 0.282,
           "uncertain": 2530,
           "fill": 0.156,
-          "grid": "patterns/books/quentel1544_65_outline_p1.txt"
+          "archived_grid": "patterns/books/quentel1544_65_outline_p1.txt",
+          "coverage_note": "freehand outline outside current scope"
         }
       ],
       "source_url": "https://archive.org/details/quentell-1544-eyn-new-kuenstich-bnfbpt-6k-1510823d/page/n64/mode/1up",
@@ -196,7 +199,8 @@
           "threshold": 0.388,
           "uncertain": 627,
           "fill": 0.605,
-          "grid": "patterns/books/quentel1544_67_alphabet_p1.txt"
+          "archived_grid": "patterns/books/quentel1544_67_alphabet_p1.txt",
+          "coverage_note": "replaced by whole alphabet sheet"
         },
         {
           "name": "plate67-alphabet_b2",
@@ -214,7 +218,8 @@
           "threshold": 0.388,
           "uncertain": 1177,
           "fill": 0.617,
-          "grid": "patterns/books/quentel1544_67_alphabet_p2.txt"
+          "archived_grid": "patterns/books/quentel1544_67_alphabet_p2.txt",
+          "coverage_note": "replaced by whole alphabet sheet"
         },
         {
           "name": "plate67-alphabet_b3",
@@ -232,7 +237,8 @@
           "threshold": 0.388,
           "uncertain": 194,
           "fill": 0.534,
-          "grid": "patterns/books/quentel1544_67_alphabet_p3.txt"
+          "archived_grid": "patterns/books/quentel1544_67_alphabet_p3.txt",
+          "coverage_note": "replaced by whole alphabet sheet"
         },
         {
           "name": "plate67-alphabet_b4",
@@ -250,7 +256,8 @@
           "threshold": 0.388,
           "uncertain": 352,
           "fill": 0.628,
-          "grid": "patterns/books/quentel1544_67_alphabet_p4.txt"
+          "archived_grid": "patterns/books/quentel1544_67_alphabet_p4.txt",
+          "coverage_note": "replaced by whole alphabet sheet"
         },
         {
           "name": "plate67-alphabet_b5",
@@ -268,7 +275,8 @@
           "threshold": 0.388,
           "uncertain": 133,
           "fill": 0.414,
-          "grid": "patterns/books/quentel1544_67_alphabet_p5.txt"
+          "archived_grid": "patterns/books/quentel1544_67_alphabet_p5.txt",
+          "coverage_note": "replaced by whole alphabet sheet"
         },
         {
           "name": "plate67-alphabet_b6",
@@ -286,7 +294,8 @@
           "threshold": 0.388,
           "uncertain": 229,
           "fill": 0.651,
-          "grid": "patterns/books/quentel1544_67_alphabet_p6.txt"
+          "archived_grid": "patterns/books/quentel1544_67_alphabet_p6.txt",
+          "coverage_note": "replaced by whole alphabet sheet"
         },
         {
           "name": "plate67-alphabet_b7",
@@ -304,7 +313,8 @@
           "threshold": 0.388,
           "uncertain": 352,
           "fill": 0.659,
-          "grid": "patterns/books/quentel1544_67_alphabet_p7.txt"
+          "archived_grid": "patterns/books/quentel1544_67_alphabet_p7.txt",
+          "coverage_note": "replaced by whole alphabet sheet"
         }
       ],
       "source_url": "https://archive.org/details/quentell-1544-eyn-new-kuenstich-bnfbpt-6k-1510823d/page/n66/mode/1up",
@@ -341,7 +351,8 @@
           "threshold": 0.475,
           "uncertain": 291,
           "fill": 0.379,
-          "grid": "patterns/books/quentel1544_68_alphabet_p1.txt"
+          "archived_grid": "patterns/books/quentel1544_68_alphabet_p1.txt",
+          "coverage_note": "replaced by whole alphabet sheet"
         },
         {
           "name": "plate68-alphabet_b2",
@@ -359,7 +370,8 @@
           "threshold": 0.475,
           "uncertain": 215,
           "fill": 0.339,
-          "grid": "patterns/books/quentel1544_68_alphabet_p2.txt"
+          "archived_grid": "patterns/books/quentel1544_68_alphabet_p2.txt",
+          "coverage_note": "replaced by whole alphabet sheet"
         },
         {
           "name": "plate68-alphabet_b3",
@@ -377,7 +389,8 @@
           "threshold": 0.475,
           "uncertain": 284,
           "fill": 0.353,
-          "grid": "patterns/books/quentel1544_68_alphabet_p3.txt"
+          "archived_grid": "patterns/books/quentel1544_68_alphabet_p3.txt",
+          "coverage_note": "replaced by whole alphabet sheet"
         },
         {
           "name": "plate68-alphabet_b4",
@@ -395,7 +408,8 @@
           "threshold": 0.475,
           "uncertain": 305,
           "fill": 0.422,
-          "grid": "patterns/books/quentel1544_68_alphabet_p4.txt"
+          "archived_grid": "patterns/books/quentel1544_68_alphabet_p4.txt",
+          "coverage_note": "replaced by whole alphabet sheet"
         },
         {
           "name": "plate68-alphabet_b5",
@@ -413,7 +427,8 @@
           "threshold": 0.475,
           "uncertain": 298,
           "fill": 0.36,
-          "grid": "patterns/books/quentel1544_68_alphabet_p5.txt"
+          "archived_grid": "patterns/books/quentel1544_68_alphabet_p5.txt",
+          "coverage_note": "replaced by whole alphabet sheet"
         },
         {
           "name": "plate68-alphabet_b6",
@@ -431,7 +446,8 @@
           "threshold": 0.475,
           "uncertain": 427,
           "fill": 0.496,
-          "grid": "patterns/books/quentel1544_68_alphabet_p6.txt"
+          "archived_grid": "patterns/books/quentel1544_68_alphabet_p6.txt",
+          "coverage_note": "replaced by whole alphabet sheet"
         }
       ],
       "source_url": "https://archive.org/details/quentell-1544-eyn-new-kuenstich-bnfbpt-6k-1510823d/page/n67/mode/1up",
