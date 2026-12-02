@@ -1,6 +1,6 @@
 # Eyn new kunstlich Modelbuech, darynn vill schoener staelen (1544)
 
-The [counted-grid gallery](https://hideftextiles.github.io/sjonabok-data-quentel1544-lotz17/) has four TXT grids.
+The [counted-grid gallery](https://sjonabok.github.io/sjonabok-data-quentel1544-lotz17/) has four TXT grids.
 
 | Archive page | Coverage |
 |---|---|
@@ -14,4 +14,4 @@ On n64 the right-hand outline is recorded in the page ledger. The existing revie
 
 [Source pages](books/images.csv) · [First-pass provenance](metadata/pages-63-68-first-pass.json) · [Catalogue and scan rights](metadata/README.md)
 
-Counted alphabets are kept as complete sheets, including their row spacing. [Stafróf](https://github.com/HiDefTextiles/Sjonabok-stafrof) handles individual glyphs. The [sheet readings](metadata/counted-alphabet-sheets.json) record source links, measurements and reader options.
+Counted alphabets are kept as complete sheets, including their row spacing. [Stafróf](https://github.com/sjonabok/Sjonabok-stafrof) handles individual glyphs. The [sheet readings](metadata/counted-alphabet-sheets.json) record source links, measurements and reader options.
