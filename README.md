@@ -1,6 +1,6 @@
 # Eyn new kunstlich Modelbuech, darynn vill schoener staelen (1544)
 
-The [counted-grid gallery](https://sjonabok.github.io/sjonabok-data-quentel1544-lotz17/) has four TXT grids.
+The [counted-grid gallery](https://sjonabok.github.io/data-quentel1544-lotz17/) has four TXT grids.
 
 | Archive page | Coverage |
 |---|---|
