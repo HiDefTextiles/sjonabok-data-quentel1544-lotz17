@@ -14,4 +14,15 @@ On n64 the right-hand outline is recorded in the page ledger. The existing revie
 
 [Source pages](books/images.csv) · [First-pass provenance](metadata/pages-63-68-first-pass.json) · [Catalogue and scan rights](metadata/README.md)
 
-Counted alphabets are kept as complete sheets, including their row spacing. [Stafróf](https://github.com/sjonabok/Sjonabok-stafrof) handles individual glyphs. The [sheet readings](metadata/counted-alphabet-sheets.json) record source links, measurements and reader options.
+Counted alphabets are kept as complete sheets, including their row spacing. [Stafróf](https://github.com/sjonabok/stafrof) handles individual glyphs. The [sheet readings](metadata/counted-alphabet-sheets.json) record source links, measurements and reader options.
+
+## Licence
+
+The grids, previews and metadata in this repository are released under the
+[Creative Commons Attribution 4.0 International licence (CC BY 4.0)](LICENSE).
+Credit: *Helga Ingimundardóttir, Háskóli Íslands (HiDef Textiles)*, and name the
+source shown above.
+
+The source manuscript or book is in the public domain. Photographs and scans of it
+are not covered by this licence: they keep the terms of the institution that holds
+them, as stated above.
